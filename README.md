@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://hanzo.ai">
-    <img src="./assets/header.svg" alt="Antje Worring — Co-CEO @ Hanzo AI" width="100%" />
+    <img src="./assets/header.svg" alt="Antje Worring — CEO @ Hanzo AI" width="100%" />
   </a>
 </p>
 
@@ -12,7 +12,7 @@
   <a href="https://x.com/hanzoai"><img src="https://img.shields.io/badge/X-@hanzoai-000000?style=for-the-badge&logo=x&logoColor=white" alt="X @hanzoai" /></a>
 </p>
 
-Hi — I'm **Antje Worring**, Co-CEO of **[Hanzo AI](https://hanzo.ai)** (co-leading with [@zeekay](https://github.com/zeekay)) and co-founder of **[Zoo Labs Foundation](https://github.com/zoo-labs)**.
+Hi — I'm **Antje Worring**, CEO of **[Hanzo AI](https://hanzo.ai)** and co-founder of **[Zoo Labs Foundation](https://github.com/zoo-labs)**.
 
 We build **open, provider-agnostic AI infrastructure** — frontier & Zen foundational models, an OpenAI-compatible `/v1` inference API, an open-source cloud control plane, and 260+ MCP tools — so developers can ship AI agents and apps without vendor lock-in.
 

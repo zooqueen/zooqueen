@@ -27,7 +27,7 @@
 
   <!-- Name & Title -->
   <text x="116" y="75" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.4">Antje Worring</text>
-  <text x="116" y="101" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="500">Co-CEO @ Hanzo AI  ·  San Francisco, CA</text>
+  <text x="116" y="101" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="500">CEO @ Hanzo AI  ·  San Francisco, CA</text>
 
   <!-- Pill CTA on right -->
   <g transform="translate(696, 56)">
