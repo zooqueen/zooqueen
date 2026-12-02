@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://hanzo.ai"><img src="https://img.shields.io/badge/Start_Building-hanzo.ai-09090b?style=for-the-badge&logo=vercel&logoColor=white" alt="Start Building at hanzo.ai" /></a>
+  <a href="https://hanzo.ai"><img src="https://img.shields.io/badge/Start_Building-hanzo.ai-09090b?style=for-the-badge" alt="Start Building at hanzo.ai" /></a>
   <a href="https://cloud.hanzo.ai"><img src="https://img.shields.io/badge/Hanzo_Cloud-Get_API_Key-18181b?style=for-the-badge" alt="Hanzo Cloud" /></a>
   <a href="https://docs.hanzo.ai"><img src="https://img.shields.io/badge/Docs-docs.hanzo.ai-27272a?style=for-the-badge" alt="Hanzo Docs" /></a>
   <a href="https://www.linkedin.com/in/antje-worring/"><img src="https://img.shields.io/badge/LinkedIn-Antje_Worring-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
