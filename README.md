@@ -66,6 +66,7 @@ If you maintain an open-source **AI agent, MCP server, coding assistant, LLM gat
 | **[hanzoai/ui](https://github.com/hanzoai/ui)** | React component library for AI applications ([ui.hanzo.ai](https://ui.hanzo.ai)) | ![Stars](https://img.shields.io/github/stars/hanzoai/ui?style=flat-square&color=18181b) |
 | **[hanzoai/engine](https://github.com/hanzoai/engine)** | Native Rust LLM & embedding inference engine for foundational models | ![Stars](https://img.shields.io/github/stars/hanzoai/engine?style=flat-square&color=18181b) |
 | **[hanzoai/python-sdk](https://github.com/hanzoai/python-sdk)** | Complete Python SDK: agents, MCP tools, memory, inference, cloud & KMS | ![Stars](https://img.shields.io/github/stars/hanzoai/python-sdk?style=flat-square&color=18181b) |
+| **[zooqueen/antjeworring.com](https://github.com/zooqueen/antjeworring.com)** | Open-source personal homepage & blog — AI research essays, ventures & Hanzo OSS links | ![Stars](https://img.shields.io/github/stars/zooqueen/antjeworring.com?style=flat-square&color=18181b) |
 | **[zoo-labs/zoo](https://github.com/zoo-labs/zoo)** | Zoo Labs Foundation — open decentralized AI & DeSci research network | ![Stars](https://img.shields.io/github/stars/zoo-labs/zoo?style=flat-square&color=18181b) |
 
 ---
@@ -75,5 +76,5 @@ If you maintain an open-source **AI agent, MCP server, coding assistant, LLM gat
   <a href="https://cloud.hanzo.ai">cloud.hanzo.ai</a> ·
   <a href="https://docs.hanzo.ai">docs.hanzo.ai</a> ·
   <a href="https://hanzo.app">hanzo.app</a> ·
-  <a href="https://antjeworr.ing">antjeworr.ing</a>
+  <a href="https://github.com/zooqueen/antjeworring.com">Personal Blog &amp; Homepage (OSS)</a>
 </p>
